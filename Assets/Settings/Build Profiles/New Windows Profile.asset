@@ -41,7 +41,7 @@ MonoBehaviour:
     - line: '|   m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b:
         0.1254902, a: 1}'
     - line: '|   m_ShowUnitySplashScreen: 1'
-    - line: '|   m_ShowUnitySplashLogo: 1'
+    - line: '|   m_ShowUnitySplashLogo: 0'
     - line: '|   m_SplashScreenOverlayOpacity: 1'
     - line: '|   m_SplashScreenAnimation: 1'
     - line: '|   m_SplashScreenLogoStyle: 1'
@@ -64,6 +64,9 @@ MonoBehaviour:
     - line: '|     height: 1'
     - line: '|   m_SplashScreenLogos:'
     - line: '|   - logo: {fileID: -5942429331398612822, guid: cd70f0a5426f8814f8f1f6779ddc50bd,
+        type: 3}'
+    - line: '|     duration: 2'
+    - line: '|   - logo: {fileID: 3195242472638425330, guid: 88c5285956a90894f8378e05e83c0792,
         type: 3}'
     - line: '|     duration: 2'
     - line: '|   m_VirtualRealitySplashScreen: {fileID: 2800000, guid: cd70f0a5426f8814f8f1f6779ddc50bd,
@@ -317,7 +320,7 @@ MonoBehaviour:
     - line: '|   - m_BuildTarget: '
     - line: '|     m_Icons:'
     - line: '|     - serializedVersion: 2'
-    - line: '|       m_Icon: {fileID: 2800000, guid: cd70f0a5426f8814f8f1f6779ddc50bd,
+    - line: '|       m_Icon: {fileID: 2800000, guid: 88c5285956a90894f8378e05e83c0792,
         type: 3}'
     - line: '|       m_Width: 128'
     - line: '|       m_Height: 128'
