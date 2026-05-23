@@ -147,7 +147,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      PingPong2DLogo_0: 3195242472638425330
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
